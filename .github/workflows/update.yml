@@ -29,7 +29,9 @@ jobs:
           git checkout master
 
       - name: Install dependencies
-        run: npm ci
+        run: |
+          rm package-lock.json
+          npm install
 
       - name: Update & Push dependencies
         run: |
