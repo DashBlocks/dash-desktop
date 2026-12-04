@@ -9,7 +9,7 @@ const base = {
     module: {
         rules: [
             {
-                test: /\.jsx?$/,
+                test: /\.(?:mjs|js|jsx)$/,
                 loader: 'babel-loader',
                 options: {
                     presets: ['@babel/preset-env', '@babel/preset-react']
