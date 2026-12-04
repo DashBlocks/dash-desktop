@@ -1,4 +1,4 @@
-name: Update GUI & Packager
+name: Update deps
 
 on:
   workflow_dispatch:
